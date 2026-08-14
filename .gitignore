@@ -1,0 +1,16 @@
+# Legacy WordPress export leftovers (unused by the static site)
+wp-content/
+wp-includes/
+_live_thkk.html
+
+# Local dev-only tooling
+clone-live.ps1
+normalize-static-site.ps1
+
+# Contact form runtime data (never commit real visitor submissions)
+storage/*.log
+storage/*.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
