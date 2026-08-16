@@ -16,4 +16,5 @@
       activeLink.setAttribute('aria-current', 'page');
     }
   }
+
 })();
