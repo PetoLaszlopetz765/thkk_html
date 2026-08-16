@@ -169,6 +169,10 @@ img {
   border-color: rgba(255, 255, 255, 0.55) !important;
 }
 
+.faq-mobile-divider {
+  display: none;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -499,6 +503,19 @@ textarea {
 }
 
 @media (max-width: 980px) {
+  #sp-yxjfk7rbxjpc .faq-mobile-divider {
+    display: flex;
+  }
+
+  #sp-yxjfk7rbxjpc .faq-mobile-divider .sp-divider {
+    width: 90%;
+    border-top: 1px solid rgba(255, 255, 255, 0.55);
+  }
+
+  #sp-yxjfk7rbxjpc .faq-mobile-duplicate-divider {
+    display: none;
+  }
+
   .hero-grid,
   .grid-3,
   .split,
