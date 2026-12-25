@@ -36,3 +36,8 @@
 - Canonical tags are set on every page.
 - robots.txt and sitemap.xml are included.
 - Replace placeholder blog content with real posts.
+
+## Kapcsolódó repók
+
+- `thkk` – a weboldal korábbi Next.js kísérlete, nem ez valósult meg.
+- `thkk_szavazas` – társasházi közgyűlési jelenlét- és szavazáskezelő alkalmazás.
